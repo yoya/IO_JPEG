@@ -191,3 +191,9 @@ file_put_contents('output.jpg', ob_get_clean());
 - ITU-T T.84 (JPEG extensions, Table B.1 Marker code assignments): https://www.itu.int/rec/T-REC-T.84-199607-I/en
 - ITU-T T.872 (APP14 Adobe marker): https://www.itu.int/rec/T-REC-T.872-201206-I
 - http://pwiki.awm.jp/~yoya/?JPEG
+
+## Where IO_Bit is used
+
+Markers are scanned byte by byte, and segment lengths are read with `getUI16BE()`.
+
+[IO_Bit Wiki](https://github.com/yoya/IO_Bit/wiki)
