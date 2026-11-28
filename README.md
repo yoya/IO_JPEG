@@ -30,7 +30,7 @@ SOI:
 	Start Of Image
 APP0: length=16
 	identifier:JFIF 
-	verison:1.01
+	version:1.01
 	U:1 Xd:72 Yd:72 Xt:0 Yt:0 RGB(size:0)
 APP1: length=354
 APP1: length=2580
@@ -103,7 +103,7 @@ DHT: length=31
 % php vendor/yoya/io_jpeg/sample/jpegcolor.php -f input.jpg
 APP0:
 	identifier:JFIF 
-	verison:1.01
+	version:1.01
 	U:1 Xd:72 Yd:72 Xt:0 Yt:0 RGB(size:0)
 SOF0:
 	ComponentID: 1 2 3 
@@ -111,7 +111,7 @@ SOF0:
 % php vendor/yoya/io_jpeg/sample/jpegcolor.php -f output.jpg
 APP0:
 	identifier:JFIF 
-	verison:1.01
+	version:1.01
 	U:1 Xd:72 Yd:72 Xt:0 Yt:0 RGB(size:0)
 APP14:
 	ID:Adobe Version:100 Flag0:0x4000 Flag1:0x0000 ColorTransform:0(RGB or CMYK)
