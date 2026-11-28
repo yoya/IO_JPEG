@@ -525,7 +525,7 @@ check('dump restart RST3 fill', true, strpos($out, "\nRST3: length=(null) fill=1
 check('dump restart EOI fill', true, strpos($out, "\nEOI: fill=3\n\tEnd Of Image\n") !== false);
 check('dump restart DQT 16-bit', true, strpos($out, "\tPq:1(16-bit) Tq:0\n\tQ[k=0x00]:012c 0190 ") !== false);
 $out = dumpJPEG(parseJPEG(dataFile('baseline.jpg')), array('detail' => true));
-check('dump baseline APP0', true, strpos($out, "\tverison:1.02\n\tU:1 Xd:72 Yd:72 Xt:2 Yt:1 RGB(size:6)\n") !== false);
+check('dump baseline APP0', true, strpos($out, "\tversion:1.02\n\tU:1 Xd:72 Yd:72 Xt:2 Yt:1 RGB(size:6)\n") !== false);
 check('dump baseline SOF0', true, strpos($out, "\t(Baseline DCT)\n\tP:8 Y:16 X:16 Nf:3\n\t[i=1]: C:1 H:2 V:2 Tq:0\n") !== false);
 check('dump baseline DHT', true, strpos($out, "\tTc:1(AC) Th:0\n\tLi:0 2 1 3 0 0 0 0 0 0 0 0 0 0 0 0\n") !== false);
 check('dump baseline SOS', true, strpos($out, "\tSs:0 Se:63 Ah:0 Al:0\n\t(Huffman Encoded Data len:43)\n") !== false);

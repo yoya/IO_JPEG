@@ -360,7 +360,7 @@ class IO_JPEG_Chunk {
             echo "\tidentifier:$identifier\n";
             if ($identifier === "JFIF\0") {
                 $version = $this->version;
-                echo "\tverison:$version\n";
+                echo "\tversion:$version\n";
                 echo "\tU:{$this->U} Xd:{$this->Xd} Yd:{$this->Yd} Xt:{$this->Xt} Yt:{$this->Yt} RGB(size:".strlen($this->RGB).")\n";
             } else {
                 $extension_code = $this->extension_code;
