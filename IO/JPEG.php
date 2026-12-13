@@ -1,7 +1,7 @@
 <?php
 
 /*
-  IO_JPEG class -- v6.2
+  IO_JPEG class -- v6.3
   (c) 2012/11/06 yoya@awm.jp
   ref) http://pwiki.awm.jp/~yoya/?JPEG
  */
