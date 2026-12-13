@@ -177,7 +177,6 @@ file_put_contents('output.jpg', ob_get_clean());
 
 - `build()` は結果を返さずに echo する。
 - SOF9〜15 (算術符号) は中身を解釈しない (バイト列のままなら読み書きできる)。
-- 同じオブジェクトで `parse()` を 2 回呼ぶと、セグメントの配列が後ろに足される。
 
 # Test
 

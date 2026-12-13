@@ -177,7 +177,6 @@ file_put_contents('output.jpg', ob_get_clean());
 
 - `build()` echoes the result instead of returning it.
 - The content of SOF9-15 (arithmetic coding) is not decoded (they can be read and written as bytes).
-- Calling `parse()` twice on the same object appends to the segment array.
 
 # Test
 
