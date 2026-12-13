@@ -17,6 +17,7 @@ class IO_JPEG {
     var $_jpegdata = null;
     var $_jpegChunk = array();
     function parse($jpegdata, $eoiFinish = true, $sosScan = true) {
+        $this->_jpegChunk = array();
         $this->_jpegdata = $jpegdata;
         $bitin = new IO_Bit();
         $bitin->input($jpegdata);

@@ -636,5 +636,14 @@ foreach (array('jpegdump.php', 'jpegrebuild.php', 'jpegrepair.php', 'jpegdelmeta
 }
 rmdir($tmpDir);
 
+// Reusing the parser must give the same output as parsing the second file alone.
+$used = new IO_JPEG();
+$used->parse(file_get_contents(__DIR__.'/data/cmyk.jpg'));
+$second = file_get_contents(__DIR__.'/data/baseline.jpg');
+$used->parse($second);
+ob_start();
+$used->build();
+check('parse twice: second image only', $second, ob_get_clean());
+
 echo "passed: $passed, failed: $failed".PHP_EOL;
 exit($failed ? 1 : 0);
